@@ -15,6 +15,6 @@ RTView: real-time watching for Cardano nodes
 IMPORTANT
 =========
 
-This project is archived, its development was stopped 2 years ago.
+This project is archived, its development was stopped 4 years ago.
 
 Please check out our brand new RTView `here <https://github.com/input-output-hk/cardano-node/blob/master/cardano-tracer/docs/cardano-rtview.md>`_.
